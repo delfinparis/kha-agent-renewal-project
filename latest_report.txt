@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-11-29
+[KHA] License Renewal Report — 2026-11-30
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     875
-KEEP (needs renewal):         157
-KEEP (no match in DFPR):      995
-Total needing renewal:        1152
+REMOVE (already renewed):     798
+KEEP (needs renewal):         147
+KEEP (no match in DFPR):      1081
+Total needing renewal:        1228
 
---- Agents Who Renewed (875) ---
+--- Agents Who Renewed (798) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -30,7 +30,6 @@ Total needing renewal:        1152
   Aida Roldan                         | expires 04/30/2028 (already renewed)
   Aileen Cordero                      | expires 04/30/2028 (already renewed)
   Aja Phillips                        | expires 04/30/2028 (already renewed)
-  Ala Abdelrahim                      | expires 04/30/2028 (already renewed)
   Alan Gomez                          | expires 04/30/2028 (already renewed)
   Alberto Mendez                      | expires 04/30/2028 (already renewed)
   Alec Mikes                          | expires 04/30/2028 (already renewed)
@@ -50,7 +49,6 @@ Total needing renewal:        1152
   Alysia Hamlet                       | expires 04/30/2028 (already renewed)
   Ambrose Arrieta                     | expires 04/30/2028 (already renewed)
   Ameera Ortiz                        | expires 04/30/2028 (already renewed)
-  Amin Saade                          | expires 04/30/2028 (already renewed)
   Amir Abed                           | expires 04/30/2028 (already renewed)
   Amit Kapur                          | expires 04/30/2028 (already renewed)
   Amy Darling                         | expires 04/30/2028 (already renewed)
@@ -58,20 +56,17 @@ Total needing renewal:        1152
   Ana Markovic                        | expires 04/30/2028 (already renewed)
   Ana Valverde                        | expires 04/30/2028 (already renewed)
   Andre Martin                        | expires 04/30/2028 (already renewed)
-  Andrea Abonce                       | expires 04/30/2028 (already renewed)
   Andrea Benavidez                    | expires 04/30/2028 (already renewed)
   Andrea Crockwell                    | expires 04/30/2028 (already renewed)
   Andrea Owens                        | expires 04/30/2028 (already renewed)
   Andrea Pesce                        | expires 04/30/2028 (already renewed)
   Andres Garibay                      | expires 04/30/2028 (already renewed)
   Andres Montoya                      | expires 04/30/2028 (already renewed)
-  Andres Mota Ruiz                    | expires 04/30/2028 (already renewed)
   Andrew Nathan                       | expires 04/30/2027 (already renewed)
   Andrew Taylor                       | expires 04/30/2028 (already renewed)
   Andrew Yurasek                      | expires 04/30/2028 (already renewed)
   Andy Andrade                        | expires 04/30/2027 (already renewed)
   Angela Beckham                      | expires 04/30/2028 (already renewed)
-  Anjali Khetarpal                    | expires 04/30/2028 (already renewed)
   Anju Gogana                         | expires 04/30/2028 (already renewed)
   Ankica Kikas                        | expires 04/30/2028 (already renewed)
   Anna Comer                          | expires 04/30/2028 (already renewed)
@@ -84,7 +79,6 @@ Total needing renewal:        1152
   Anthony Gelazius                    | expires 04/30/2028 (already renewed)
   Anthony Gonzalez                    | expires 04/30/2028 (already renewed)
   Anthony Siwinski                    | expires 04/30/2028 (already renewed)
-  Antonia Di Meola                    | expires 04/30/2028 (already renewed)
   Antonio Cox                         | expires 04/30/2028 (already renewed)
   Arielle Henry                       | expires 04/30/2028 (already renewed)
   Ariz Gohar                          | expires 04/30/2028 (already renewed)
@@ -94,7 +88,6 @@ Total needing renewal:        1152
   Arvin Javier                        | expires 04/30/2028 (already renewed)
   Aryelle Smith                       | expires 04/30/2028 (already renewed)
   Ashaunte Matthews                   | expires 04/30/2028 (already renewed)
-  Asher Rehana                        | expires 04/30/2027 (already renewed)
   Ashley Moss                         | expires 04/30/2028 (already renewed)
   Ashley Roybal                       | expires 04/30/2028 (already renewed)
   Asima Shazzad                       | expires 04/30/2028 (already renewed)
@@ -131,12 +124,10 @@ Total needing renewal:        1152
   Caprice Williams                    | expires 04/30/2028 (already renewed)
   Carl Frazier                        | expires 04/30/2028 (already renewed)
   Carl Smith                          | expires 04/30/2028 (already renewed)
-  Carla Sumerlin                      | expires 04/30/2028 (already renewed)
   Carmen Maugeri                      | expires 04/30/2028 (already renewed)
   Caroline Mesaf                      | expires 04/30/2028 (already renewed)
   Caroline Seufert                    | expires 04/30/2028 (already renewed)
   Casey Merchant                      | expires 04/30/2028 (already renewed)
-  Cassandra Muhammad                  | expires 04/30/2028 (already renewed)
   Catherine Craighead                 | expires 04/30/2028 (already renewed)
   Catty Salgado                       | expires 04/30/2028 (already renewed)
   Cennet Gundogdu                     | expires 04/30/2028 (already renewed)
@@ -145,12 +136,10 @@ Total needing renewal:        1152
   Chad Rapsky                         | expires 04/30/2028 (already renewed)
   Chanale Jackson                     | expires 04/30/2028 (already renewed)
   Chandler Salomon                    | expires 04/30/2028 (already renewed)
-  Chandra Roberts                     | expires 07/31/2028 (already renewed)
   Charles Wettersten                  | expires 04/30/2028 (already renewed)
   Chartiece Walker                    | expires 04/30/2028 (already renewed)
   Chelsea Beck                        | expires 04/30/2028 (already renewed)
   Chiara Graham                       | expires 04/30/2028 (already renewed)
-  Chiquita Jackson                    | expires 07/31/2028 (already renewed)
   Chris Arce                          | expires 04/30/2028 (already renewed)
   Chris Oceguera                      | expires 04/30/2028 (already renewed)
   Chris Placeres                      | expires 04/30/2028 (already renewed)
@@ -164,7 +153,6 @@ Total needing renewal:        1152
   Christopher Malone                  | expires 04/30/2028 (already renewed)
   Christopher Royal                   | expires 04/30/2028 (already renewed)
   Clarissa Hogue                      | expires 04/30/2028 (already renewed)
-  Colin Tahi                          | expires 07/31/2028 (already renewed)
   Collins Bonnema                     | expires 04/30/2028 (already renewed)
   Consuelo Pacheco                    | expires 04/30/2028 (already renewed)
   Corey Howard                        | expires 04/30/2028 (already renewed)
@@ -190,7 +178,6 @@ Total needing renewal:        1152
   Danielle Schaefer                   | expires 04/30/2028 (already renewed)
   Dany Bourjas                        | expires 04/30/2028 (already renewed)
   Darius Hennington                   | expires 04/30/2028 (already renewed)
-  Darlene Lakes                       | expires 04/30/2027 (already renewed)
   Darnell Glover                      | expires 04/30/2028 (already renewed)
   Darrell Falcon                      | expires 04/30/2028 (already renewed)
   Daryl Molden                        | expires 04/30/2028 (already renewed)
@@ -240,7 +227,6 @@ Total needing renewal:        1152
   Eliana Smaglinski                   | expires 04/30/2028 (already renewed)
   Elijah Olasunkanmi                  | expires 04/30/2028 (already renewed)
   Elizabeth Elie                      | expires 04/30/2028 (already renewed)
-  Elizabeth Ortega                    | expires 04/30/2028 (already renewed)
   Elizabeth Robinson                  | expires 04/30/2028 (already renewed)
   Elyahu Herszberg                    | expires 04/30/2028 (already renewed)
   Emily Beaufort                      | expires 04/30/2028 (already renewed)
@@ -254,17 +240,12 @@ Total needing renewal:        1152
   Eric Rojas                          | expires 04/30/2028 (already renewed)
   Erica Purnell                       | expires 04/30/2028 (already renewed)
   Erick Zambrano                      | expires 04/30/2028 (already renewed)
-  Erik Palmerin                       | expires 04/30/2028 (already renewed)
-  Erikka English                      | expires 04/30/2028 (already renewed)
   Ernest Caston                       | expires 04/30/2028 (already renewed)
   Ernesto Villa                       | expires 04/30/2028 (already renewed)
   Errol Jones                         | expires 04/30/2028 (already renewed)
   Ethan Forman                        | expires 04/30/2028 (already renewed)
-  Eugene Beckles                      | expires 04/30/2028 (already renewed)
   Eugenia Brown                       | expires 04/30/2028 (already renewed)
   Eunice Garcia                       | expires 04/30/2028 (already renewed)
-  Evan Taylor                         | expires 07/31/2028 (already renewed)
-  Fabiola Hernandez                   | expires 07/31/2026 (already renewed)
   Fahrudin Dzanovic                   | expires 04/30/2027 (already renewed)
   Faiza Butt                          | expires 04/30/2028 (already renewed)
   Farah Kothari                       | expires 04/30/2028 (already renewed)
@@ -273,12 +254,10 @@ Total needing renewal:        1152
   Fatima Issa                         | expires 04/30/2028 (already renewed)
   Fatima Raza                         | expires 04/30/2028 (already renewed)
   Fatmir Bekiri                       | expires 04/30/2028 (already renewed)
-  Felicia Smiley                      | expires 04/30/2028 (already renewed)
   Francesca Zozzaro                   | expires 04/30/2028 (already renewed)
   Francisco Lopez                     | expires 04/30/2028 (already renewed)
   Francisco Ordaz                     | expires 04/30/2028 (already renewed)
   Francisco Segovia                   | expires 04/30/2028 (already renewed)
-  Franklin Abel                       | expires 04/30/2028 (already renewed)
   Franklin Ponce                      | expires 04/30/2028 (already renewed)
   Franklin Vuong                      | expires 04/30/2028 (already renewed)
   Fred Bernacchi                      | expires 04/30/2028 (already renewed)
@@ -290,7 +269,6 @@ Total needing renewal:        1152
   Garret Glaser                       | expires 04/30/2028 (already renewed)
   Garvin John                         | expires 04/30/2028 (already renewed)
   Genesis Bencivenga                  | expires 04/30/2028 (already renewed)
-  George Kourkouvis                   | expires 04/30/2028 (already renewed)
   George Mounsef                      | expires 04/30/2028 (already renewed)
   George Olufunmi                     | expires 04/30/2028 (already renewed)
   George Tai                          | expires 04/30/2028 (already renewed)
@@ -326,7 +304,6 @@ Total needing renewal:        1152
   Ingab Robins                        | expires 04/30/2028 (already renewed)
   Irina Doros                         | expires 04/30/2028 (already renewed)
   Ivan Avila                          | expires 04/30/2028 (already renewed)
-  Iven Kiser                          | expires 04/30/2028 (already renewed)
   Ivica Poposki                       | expires 04/30/2028 (already renewed)
   Ivona Pejchinoska                   | expires 04/30/2028 (already renewed)
   Jacinta Johnson                     | expires 04/30/2028 (already renewed)
@@ -334,10 +311,8 @@ Total needing renewal:        1152
   Jacob Lyons                         | expires 04/30/2028 (already renewed)
   Jacob Szymanski                     | expires 04/30/2028 (already renewed)
   Jacqueline Green                    | expires 04/30/2028 (already renewed)
-  Jada Keyes                          | expires 04/30/2028 (already renewed)
   Jaiden Young                        | expires 04/30/2028 (already renewed)
   Jalen Hopson                        | expires 04/30/2028 (already renewed)
-  James Basile                        | expires 04/30/2028 (already renewed)
   James Deaner                        | expires 04/30/2028 (already renewed)
   James Garrison                      | expires 04/30/2028 (already renewed)
   James Gentile                       | expires 04/30/2028 (already renewed)
@@ -366,10 +341,8 @@ Total needing renewal:        1152
   Jay Kauffman                        | expires 04/30/2028 (already renewed)
   Jayesh Parekh                       | expires 04/30/2028 (already renewed)
   Jazmyn Gunter                       | expires 04/30/2028 (already renewed)
-  Jean Wong                           | expires 04/30/2028 (already renewed)
   Jeff Brixey                         | expires 04/30/2028 (already renewed)
   Jeff Mayra                          | expires 04/30/2028 (already renewed)
-  Jeff Osuji                          | expires 04/30/2028 (already renewed)
   Jennifer Hall                       | expires 04/30/2028 (already renewed)
   Jennifer Holt-Tucker                | expires 04/30/2028 (already renewed)
   Jennifer Rodriguez                  | expires 04/30/2028 (already renewed)
@@ -379,10 +352,8 @@ Total needing renewal:        1152
   Jerel Morris                        | expires 04/30/2028 (already renewed)
   Jerri Bush                          | expires 04/30/2028 (already renewed)
   Jessica Haskell                     | expires 07/31/2026 (already renewed)
-  Jimmy Harvard                       | expires 04/30/2028 (already renewed)
   Jimmy Prado                         | expires 04/30/2028 (already renewed)
   Joan Voorhees                       | expires 04/30/2028 (already renewed)
-  Joaquin Reyes                       | expires 04/30/2028 (already renewed)
   Joe Elizondo                        | expires 04/30/2028 (already renewed)
   Joe Napoli                          | expires 04/30/2028 (already renewed)
   Joe Whiteside                       | expires 04/30/2028 (already renewed)
@@ -398,7 +369,6 @@ Total needing renewal:        1152
   John Weidner                        | expires 04/30/2028 (already renewed)
   John Willis                         | expires 04/30/2028 (already renewed)
   Johnetta Reeves                     | expires 04/30/2028 (already renewed)
-  Johny Massih                        | expires 04/30/2027 (already renewed)
   Jonathan Bonchak                    | expires 04/30/2028 (already renewed)
   Jonathan Miller                     | expires 04/30/2028 (already renewed)
   Jonathan Rusnak                     | expires 04/30/2028 (already renewed)
@@ -409,7 +379,6 @@ Total needing renewal:        1152
   Jose Peralta                        | expires 04/30/2028 (already renewed)
   Joseph Damore                       | expires 04/30/2028 (already renewed)
   Joseph Henley                       | expires 04/30/2028 (already renewed)
-  Joseph Ryan                         | expires 04/30/2027 (already renewed)
   Joseph Zaja                         | expires 04/30/2028 (already renewed)
   Josh Rodriguez                      | expires 04/30/2028 (already renewed)
   Joshua Chou                         | expires 04/30/2028 (already renewed)
@@ -435,7 +404,6 @@ Total needing renewal:        1152
   Katherine Moore                     | expires 04/30/2028 (already renewed)
   Kathleen Krist Krueger              | expires 04/30/2028 (already renewed)
   Katie Babbitt                       | expires 04/30/2028 (already renewed)
-  Katie Smith                         | expires 04/30/2028 (already renewed)
   Katie Swartz                        | expires 04/30/2028 (already renewed)
   Kazi Wahab                          | expires 04/30/2028 (already renewed)
   Kazz Dawson                         | expires 04/30/2028 (already renewed)
@@ -446,14 +414,11 @@ Total needing renewal:        1152
   Kelly Chapman                       | expires 04/30/2028 (already renewed)
   Kelly RIch                          | expires 04/30/2028 (already renewed)
   Kelly Walkner                       | expires 04/30/2028 (already renewed)
-  Kena Pastore                        | expires 04/30/2028 (already renewed)
   Kenneth Furth                       | expires 04/30/2028 (already renewed)
   Kenneth Lauer                       | expires 04/30/2028 (already renewed)
-  Kenyatta Butcher                    | expires 04/30/2028 (already renewed)
   Ketki Parmar                        | expires 04/30/2028 (already renewed)
   Kevin Barnett                       | expires 04/30/2028 (already renewed)
   Kevin Coleman                       | expires 04/30/2028 (already renewed)
-  Kevin Delgado                       | expires 04/30/2028 (already renewed)
   Kevin Forrest                       | expires 04/30/2028 (already renewed)
   Kevin McCann                        | expires 04/30/2028 (already renewed)
   Kevin Patel                         | expires 04/30/2028 (already renewed)
@@ -490,9 +455,7 @@ Total needing renewal:        1152
   Laura Young                         | expires 04/30/2028 (already renewed)
   Lauren Alanis                       | expires 04/30/2028 (already renewed)
   Lawrence Mangalindan                | expires 04/30/2028 (already renewed)
-  Lawrence Williams                   | expires 04/30/2027 (already renewed)
   LeRoi Catlin                        | expires 04/30/2028 (already renewed)
-  Leonardo Sabate Quilarquez          | expires 04/30/2028 (already renewed)
   Lester Lis                          | expires 04/30/2028 (already renewed)
   Lewis Sutton                        | expires 04/30/2028 (already renewed)
   Li Xing                             | expires 04/30/2028 (already renewed)
@@ -508,7 +471,6 @@ Total needing renewal:        1152
   Lonnie Thomas                       | expires 04/30/2028 (already renewed)
   Lonzo Harris                        | expires 04/30/2028 (already renewed)
   Lorenzo Ricks                       | expires 04/30/2028 (already renewed)
-  Lori Dake                           | expires 04/30/2027 (already renewed)
   Lori LaMantia                       | expires 04/30/2028 (already renewed)
   Lorraine Cooper                     | expires 04/30/2028 (already renewed)
   Ludwin Artiga                       | expires 04/30/2028 (already renewed)
@@ -516,7 +478,6 @@ Total needing renewal:        1152
   Luis Vargas                         | expires 04/30/2028 (already renewed)
   Luke Collins                        | expires 04/30/2028 (already renewed)
   Luke Kingsbury                      | expires 04/30/2028 (already renewed)
-  Luke Townsend                       | expires 04/30/2027 (already renewed)
   Lula Key                            | expires 04/30/2028 (already renewed)
   Luyang Yang                         | expires 04/30/2028 (already renewed)
   Lyle Harlow                         | expires 04/30/2027 (already renewed)
@@ -529,7 +490,6 @@ Total needing renewal:        1152
   Manali Tated                        | expires 04/30/2028 (already renewed)
   Mara Greenberg                      | expires 04/30/2028 (already renewed)
   Marcin Krasnowski                   | expires 04/30/2028 (already renewed)
-  Marco Rodriguez                     | expires 04/30/2027 (already renewed)
   Marco Tang                          | expires 04/30/2028 (already renewed)
   Marcus Toussaint                    | expires 04/30/2028 (already renewed)
   Marcus Troutman                     | expires 04/30/2028 (already renewed)
@@ -538,7 +498,6 @@ Total needing renewal:        1152
   Maria Behrens                       | expires 04/30/2028 (already renewed)
   Maria Carreno                       | expires 04/30/2028 (already renewed)
   Maria Ortiz                         | expires 04/30/2028 (already renewed)
-  Mariah Hall                         | expires 04/30/2028 (already renewed)
   Marie Castle                        | expires 04/30/2028 (already renewed)
   Marie Levin                         | expires 04/30/2028 (already renewed)
   Marija Trajkovikj                   | expires 04/30/2028 (already renewed)
@@ -561,7 +520,6 @@ Total needing renewal:        1152
   Matthew Amir                        | expires 04/30/2028 (already renewed)
   Matthew Borkowski                   | expires 04/30/2028 (already renewed)
   Matthew Davis                       | expires 04/30/2028 (already renewed)
-  Matthew Geisel                      | expires 04/30/2028 (already renewed)
   Matthew Lucas                       | expires 04/30/2028 (already renewed)
   Matthew MacLagan                    | expires 04/30/2027 (already renewed)
   Matthew Plecki                      | expires 04/30/2028 (already renewed)
@@ -585,10 +543,8 @@ Total needing renewal:        1152
   Michael Mathews                     | expires 04/30/2028 (already renewed)
   Michael Parrillo                    | expires 04/30/2028 (already renewed)
   Michael Ricketts                    | expires 04/30/2028 (already renewed)
-  Michael Visvadra                    | expires 04/30/2027 (already renewed)
   Michele Chotoosingh                 | expires 04/30/2028 (already renewed)
   Michelle Creed                      | expires 04/30/2028 (already renewed)
-  Michelle Pantel                     | expires 04/30/2028 (already renewed)
   Michelle Patterson                  | expires 04/30/2028 (already renewed)
   Michelle Stegmueller                | expires 04/30/2028 (already renewed)
   Michelle Stephens                   | expires 04/30/2028 (already renewed)
@@ -598,21 +554,17 @@ Total needing renewal:        1152
   Mike McElroy                        | expires 04/30/2027 (already renewed)
   Minal Patel                         | expires 04/30/2028 (already renewed)
   Mireya Daniel                       | expires 04/30/2028 (already renewed)
-  Mirza Baig                          | expires 04/30/2028 (already renewed)
   Mohammad Mohammad                   | expires 04/30/2028 (already renewed)
   Mohammed Siddiqui                   | expires 04/30/2028 (already renewed)
   Moira Cahill                        | expires 04/30/2028 (already renewed)
   Molly Shellenberg                   | expires 04/30/2028 (already renewed)
-  Monica Ilea                         | expires 04/30/2028 (already renewed)
   Monica Wong                         | expires 04/30/2028 (already renewed)
   Monique Booth                       | expires 04/30/2028 (already renewed)
   Monique Brewer                      | expires 04/30/2028 (already renewed)
   Morgan Basham                       | expires 04/30/2028 (already renewed)
-  Muaz Farooq                         | expires 04/30/2028 (already renewed)
   Mudassar Bashir                     | expires 04/30/2028 (already renewed)
   Mustafa Noori                       | expires 04/30/2028 (already renewed)
   Mustafa Owaynat                     | expires 04/30/2028 (already renewed)
-  Nabih Kanaan                        | expires 04/30/2028 (already renewed)
   Nalini Prabhakaran                  | expires 04/30/2028 (already renewed)
   Nancy Garcia                        | expires 04/30/2028 (already renewed)
   Natalia Zukowski                    | expires 04/30/2028 (already renewed)
@@ -620,16 +572,12 @@ Total needing renewal:        1152
   Nathan Harvey                       | expires 04/30/2028 (already renewed)
   Ned Urbiztondo                      | expires 04/30/2028 (already renewed)
   Nelson Carruthers                   | expires 04/30/2028 (already renewed)
-  Nenad Dragojlovich                  | expires 04/30/2028 (already renewed)
-  Netonia Burrell                     | expires 04/30/2028 (already renewed)
   Nicci Keating                       | expires 04/30/2028 (already renewed)
-  Nicholas Bailey                     | expires 04/30/2027 (already renewed)
   Nicholas Chiaramonte                | expires 04/30/2028 (already renewed)
   Nicholas Coticchio                  | expires 04/30/2028 (already renewed)
   Nicholas Katsafados                 | expires 04/30/2027 (already renewed)
   Nick Patterson                      | expires 04/30/2027 (already renewed)
   Nicole Cato                         | expires 04/30/2028 (already renewed)
-  Nicole Frlan                        | expires 04/30/2028 (already renewed)
   Nicole Nellums                      | expires 04/30/2028 (already renewed)
   Nicole Valenzuela                   | expires 04/30/2028 (already renewed)
   Nicoll Garry                        | expires 04/30/2028 (already renewed)
@@ -646,21 +594,16 @@ Total needing renewal:        1152
   Norris Jackson                      | expires 04/30/2028 (already renewed)
   Nouman Qaiser                       | expires 04/30/2028 (already renewed)
   Nusrath Mohammed                    | expires 04/30/2028 (already renewed)
-  Obinna Ekwueme                      | expires 04/30/2027 (already renewed)
   Oleksii Aksonov                     | expires 04/30/2028 (already renewed)
   Olga Kobylinska                     | expires 04/30/2028 (already renewed)
   Olga Kowalski                       | expires 04/30/2028 (already renewed)
-  Olga Otkina                         | expires 04/30/2028 (already renewed)
   Olivia Ortiz                        | expires 04/30/2027 (already renewed)
   Omar Rivera                         | expires 04/30/2028 (already renewed)
   Ori Vardi                           | expires 04/30/2028 (already renewed)
-  Osvaldo Cardenas                    | expires 04/30/2028 (already renewed)
   Oswaldo Guezo                       | expires 04/30/2028 (already renewed)
   Otto Ruiz                           | expires 04/30/2028 (already renewed)
-  Ovidijus Stasytis                   | expires 04/30/2028 (already renewed)
   Ozzie Calhoun                       | expires 04/30/2028 (already renewed)
   Pablo Chusan                        | expires 04/30/2028 (already renewed)
-  Padmini Bhowmik                     | expires 04/30/2028 (already renewed)
   Pamela Weathersby-Williams          | expires 04/30/2028 (already renewed)
   Panan Tense                         | expires 04/30/2028 (already renewed)
   Paola Rios                          | expires 04/30/2028 (already renewed)
@@ -676,7 +619,6 @@ Total needing renewal:        1152
   Pawel Sternlicht                    | expires 04/30/2028 (already renewed)
   Peter Diaz                          | expires 04/30/2028 (already renewed)
   Peter Ilori                         | expires 04/30/2028 (already renewed)
-  Peter Kelly                         | expires 04/30/2027 (already renewed)
   Peter Nyberg                        | expires 04/30/2028 (already renewed)
   Philip McAndrew                     | expires 04/30/2028 (already renewed)
   Phillip Moore                       | expires 04/30/2028 (already renewed)
@@ -698,14 +640,11 @@ Total needing renewal:        1152
   Reginald Anderson                   | expires 04/30/2028 (already renewed)
   Rehan Masood                        | expires 04/30/2028 (already renewed)
   Reinaldo Zavarce                    | expires 04/30/2028 (already renewed)
-  Relu Ciobanu                        | expires 04/30/2027 (already renewed)
   Remedios Zambrano                   | expires 04/30/2028 (already renewed)
   Renee Matthews-Cravens              | expires 04/30/2028 (already renewed)
-  Revae Schneider                     | expires 04/30/2028 (already renewed)
   Rhyan Curtis                        | expires 04/30/2028 (already renewed)
   Ricardo Jimenez                     | expires 04/30/2028 (already renewed)
   Richard Hosmer                      | expires 04/30/2028 (already renewed)
-  Richard Vazquez                     | expires 04/30/2028 (already renewed)
   Rimonda Roeil                       | expires 04/30/2028 (already renewed)
   Risa Weiss                          | expires 04/30/2027 (already renewed)
   Roaldo Sulejmani                    | expires 04/30/2028 (already renewed)
@@ -715,7 +654,6 @@ Total needing renewal:        1152
   Roberto Loza                        | expires 04/30/2028 (already renewed)
   Rodrigo Sulejmani                   | expires 04/30/2028 (already renewed)
   Rosalind Morris                     | expires 04/30/2028 (already renewed)
-  Ruben Camacho                       | expires 04/30/2028 (already renewed)
   Ruth Wallace                        | expires 04/30/2028 (already renewed)
   Ryan Beard                          | expires 04/30/2028 (already renewed)
   Ryan Liang                          | expires 04/30/2028 (already renewed)
@@ -730,7 +668,6 @@ Total needing renewal:        1152
   Salman Hakimzadeh                   | expires 04/30/2028 (already renewed)
   Salman Rehman                       | expires 04/30/2028 (already renewed)
   Sam Burnoski                        | expires 04/30/2028 (already renewed)
-  Samara Morris                       | expires 04/30/2028 (already renewed)
   Samer Abunaser                      | expires 04/30/2028 (already renewed)
   Samuel Razo                         | expires 04/30/2028 (already renewed)
   Samuel Sykes                        | expires 04/30/2028 (already renewed)
@@ -740,13 +677,11 @@ Total needing renewal:        1152
   Sanjay Kumar                        | expires 04/30/2028 (already renewed)
   Sanjay Patel                        | expires 04/30/2028 (already renewed)
   Sarah Heise                         | expires 04/30/2028 (already renewed)
-  Sarita Scherpereel                  | expires 04/30/2027 (already renewed)
   Sathish Sekar                       | expires 04/30/2028 (already renewed)
   Sayde Martinez                      | expires 04/30/2028 (already renewed)
   Scott DuPart                        | expires 04/30/2028 (already renewed)
   Scott Jean                          | expires 04/30/2028 (already renewed)
   Scott Turner                        | expires 04/30/2028 (already renewed)
-  Sedonia Phillips                    | expires 04/30/2027 (already renewed)
   Selma Kacar                         | expires 04/30/2028 (already renewed)
   Settawoot Siripreechapong           | expires 04/30/2028 (already renewed)
   Shabbir Shams                       | expires 04/30/2028 (already renewed)
@@ -763,15 +698,12 @@ Total needing renewal:        1152
   Shengyu Xu                          | expires 04/30/2027 (already renewed)
   Shenika Banks                       | expires 04/30/2028 (already renewed)
   Sheree Bradley                      | expires 04/30/2028 (already renewed)
-  Sherod Craig                        | expires 04/30/2028 (already renewed)
   Shinita Thomas                      | expires 04/30/2028 (already renewed)
-  Shlomo Arel                         | expires 04/30/2027 (already renewed)
   Shreejana Paudel                    | expires 04/30/2028 (already renewed)
   Siamak Jahangiri                    | expires 04/30/2028 (already renewed)
   Sierra Kyles                        | expires 04/30/2028 (already renewed)
   Simplisio Perez                     | expires 04/30/2028 (already renewed)
   Sinchai Suptaveeying                | expires 04/30/2028 (already renewed)
-  Snezhana Ristova                    | expires 04/30/2028 (already renewed)
   Sonia Castro                        | expires 04/30/2028 (already renewed)
   Sotir Vando                         | expires 04/30/2028 (already renewed)
   Sourabh Garg                        | expires 04/30/2028 (already renewed)
@@ -781,7 +713,6 @@ Total needing renewal:        1152
   Stephanie Kachos                    | expires 04/30/2027 (already renewed)
   Stephanie Sotelo                    | expires 04/30/2028 (already renewed)
   Stephen Norton                      | expires 04/30/2028 (already renewed)
-  Stephen Smith                       | expires 04/30/2027 (already renewed)
   Steve Peterson                      | expires 04/30/2028 (already renewed)
   Steve Shah                          | expires 04/30/2028 (already renewed)
   Steven Birch                        | expires 04/30/2028 (already renewed)
@@ -796,14 +727,12 @@ Total needing renewal:        1152
   Syed Lateef                         | expires 04/30/2028 (already renewed)
   Sylvia Magallanes                   | expires 04/30/2028 (already renewed)
   Syreeta Houston                     | expires 04/30/2028 (already renewed)
-  TaCara Thomas                       | expires 04/30/2028 (already renewed)
   Tabish Khan                         | expires 04/30/2028 (already renewed)
   Tai Lowery                          | expires 04/30/2028 (already renewed)
   Talia Tucci                         | expires 04/30/2028 (already renewed)
   Tamara Bright                       | expires 04/30/2028 (already renewed)
   Tamika Wells                        | expires 04/30/2028 (already renewed)
   Tan Su                              | expires 04/30/2027 (already renewed)
-  Tanhia Romero                       | expires 04/30/2028 (already renewed)
   Tapeka Tolbert                      | expires 04/30/2028 (already renewed)
   Taras Bohutskyy                     | expires 04/30/2028 (already renewed)
   Tashara Mckissack                   | expires 04/30/2028 (already renewed)
@@ -826,9 +755,7 @@ Total needing renewal:        1152
   Tim McManigal                       | expires 04/30/2028 (already renewed)
   Timothy Littleton                   | expires 04/30/2028 (already renewed)
   Timothy Ritchey                     | expires 04/30/2028 (already renewed)
-  Tivia Broughton                     | expires 07/31/2026 (already renewed)
   Todd Hornberger                     | expires 04/30/2028 (already renewed)
-  Tony Razik                          | expires 04/30/2028 (already renewed)
   Tosh Chandy                         | expires 04/30/2028 (already renewed)
   Trevor Engelhardt                   | expires 04/30/2028 (already renewed)
   Trisha Japlit-Lee                   | expires 04/30/2028 (already renewed)
@@ -838,12 +765,10 @@ Total needing renewal:        1152
   Ubair Siddiqui                      | expires 04/30/2028 (already renewed)
   Umraan Syed                         | expires 04/30/2028 (already renewed)
   Vadim Shifrin                       | expires 04/30/2028 (already renewed)
-  Vance Catlin                        | expires 04/30/2027 (already renewed)
   Vandita Pateriya                    | expires 04/30/2028 (already renewed)
   Vanessa Gonzalez                    | expires 04/30/2027 (already renewed)
   Varun Khanna                        | expires 04/30/2028 (already renewed)
   Varun Malhotra                      | expires 04/30/2028 (already renewed)
-  Vasyl Levchenko                     | expires 04/30/2028 (already renewed)
   Vera Shlain                         | expires 04/30/2028 (already renewed)
   Vernita Miller                      | expires 04/30/2028 (already renewed)
   Vianney Magsino                     | expires 04/30/2028 (already renewed)
@@ -851,7 +776,6 @@ Total needing renewal:        1152
   Victor Canelas                      | expires 04/30/2028 (already renewed)
   Victor Emelife                      | expires 04/30/2028 (already renewed)
   Vijay Prabhakaran                   | expires 04/30/2028 (already renewed)
-  Vincent LaVecchia                   | expires 04/30/2027 (already renewed)
   Vincent Sadler                      | expires 04/30/2028 (already renewed)
   Virginia Gonzalez                   | expires 04/30/2028 (already renewed)
   Virginia Maugeri                    | expires 04/30/2028 (already renewed)
@@ -874,7 +798,6 @@ Total needing renewal:        1152
   Xochitl Ibarra                      | expires 04/30/2028 (already renewed)
   Yeani Yi                            | expires 04/30/2028 (already renewed)
   Yi Xue                              | expires 04/30/2028 (already renewed)
-  Yizhe Zhang                         | expires 04/30/2028 (already renewed)
   Yosef Ismail                        | expires 04/30/2028 (already renewed)
   Yu Ma                               | expires 04/30/2028 (already renewed)
   Yue Guo                             | expires 04/30/2028 (already renewed)
@@ -884,7 +807,7 @@ Total needing renewal:        1152
   Zenecia Anderson                    | expires 04/30/2028 (already renewed)
   Zumreta Hadzic                      | expires 04/30/2028 (already renewed)
 
---- Agents Still Needing Renewal (157) ---
+--- Agents Still Needing Renewal (147) ---
   Abdelrahman Kadadha                 | expires 04/30/2026 (needs renewal)
   Aileen Youkhanis                    | expires 04/30/2026 (needs renewal)
   Alisha Harris                       | expires 04/30/2026 (needs renewal)
@@ -897,16 +820,13 @@ Total needing renewal:        1152
   Angel Johnson Rooker                | expires 04/30/2026 (needs renewal)
   Antwan Lyons                        | expires 04/30/2026 (needs renewal)
   Aquanetta Baker                     | expires 04/30/2026 (needs renewal)
-  Ashley Myers                        | expires 04/30/2026 (needs renewal)
   Asiya Iskakova                      | expires 04/30/2026 (needs renewal)
   Audrey DePaulo                      | expires 04/30/2026 (needs renewal)
   Autumn Susberry                     | expires 04/30/2026 (needs renewal)
   Beverly Haynes-Silas                | expires 04/30/2024 (needs renewal)
   Bret Broaddus                       | expires 04/30/2026 (needs renewal)
   Brian Harbison                      | expires 04/30/2026 (needs renewal)
-  Brittany Davis                      | expires 07/31/2024 (needs renewal)
   Bryant Mooney                       | expires 04/30/2026 (needs renewal)
-  Carl Roppolo                        | expires 04/30/2025 (needs renewal)
   Carlos Albelo                       | expires 04/30/2026 (needs renewal)
   Carrie Mason                        | expires 04/30/2026 (needs renewal)
   Cathy Torres                        | expires 04/30/2026 (needs renewal)
@@ -933,14 +853,12 @@ Total needing renewal:        1152
   Falguni Dave                        | expires 04/30/2026 (needs renewal)
   Ferdi Dzelil                        | expires 04/30/2026 (needs renewal)
   Florinda Sanchez                    | expires 04/30/2026 (needs renewal)
-  Floyd Wilson                        | expires 04/30/2026 (needs renewal)
   Hammad Ahmed                        | expires 04/30/2026 (needs renewal)
   Harin Yogina                        | expires 04/30/2026 (needs renewal)
   Ipek Gundogdu                       | expires 04/30/2026 (needs renewal)
   Isiah Martin                        | expires 04/30/2026 (needs renewal)
   Iskra Araujo-Garcia                 | expires 04/30/2024 (needs renewal)
   Israel Vargas                       | expires 04/30/2024 (needs renewal)
-  Jacqueline Rodriguez                | expires 04/30/2026 (needs renewal)
   Jada Shavers                        | expires 04/30/2026 (needs renewal)
   James Murray                        | expires 04/30/2024 (needs renewal)
   James Raveret                       | expires 04/30/2026 (needs renewal)
@@ -955,12 +873,10 @@ Total needing renewal:        1152
   Jessica Ortiz                       | expires 04/30/2026 (needs renewal)
   Johanne Maurice                     | expires 04/30/2026 (needs renewal)
   John Boyle                          | expires 04/30/2026 (needs renewal)
-  Johnathan Scott                     | expires 04/30/2026 (needs renewal)
   Johnny Acosta                       | expires 04/30/2026 (needs renewal)
   Jonathan Satizabal                  | expires 04/30/2026 (needs renewal)
   Joseph Kiferbaum                    | expires 04/30/2026 (needs renewal)
   Joshua Ortiz                        | expires 04/30/2026 (needs renewal)
-  Joshua Ransone                      | expires 04/30/2026 (needs renewal)
   Karen Horowitz                      | expires 04/30/2024 (needs renewal)
   Katelyn Chen                        | expires 04/30/2026 (needs renewal)
   Kathy Guerville                     | expires 04/30/2026 (needs renewal)
@@ -997,7 +913,6 @@ Total needing renewal:        1152
   Pantelis Manos                      | expires 04/30/2026 (needs renewal)
   Peter Crifase                       | expires 04/30/2024 (needs renewal)
   Peter Pedroza                       | expires 04/30/2026 (needs renewal)
-  Rafal Achmirowicz                   | expires 04/30/2026 (needs renewal)
   Rayfe Flores                        | expires 04/30/2026 (needs renewal)
   Rebecca Cadena                      | expires 04/30/2026 (needs renewal)
   Renata Sostand                      | expires 04/30/2026 (needs renewal)
@@ -1034,8 +949,6 @@ Total needing renewal:        1152
   Vanessa Martinez-Torres             | expires 04/30/2026 (needs renewal)
   Vasundhra Kumar                     | expires 04/30/2026 (needs renewal)
   Victoria Cruz                       | expires 04/30/2026 (needs renewal)
-  Vincent Bolden                      | expires 04/30/2026 (needs renewal)
-  Vinhtuong Nguyen                    | expires 04/30/2026 (needs renewal)
   Vipin Bothra                        | expires 04/30/2026 (needs renewal)
   Vishali Singh                       | expires 04/30/2026 (needs renewal)
   Wahon Beugre                        | expires 04/30/2026 (needs renewal)
@@ -1043,359 +956,91 @@ Total needing renewal:        1152
   Widalis Munoz                       | expires 04/30/2026 (needs renewal)
   William Walker                      | expires 04/30/2026 (needs renewal)
 
---- Unmatched DFPR (Manual Review) (355) ---
+--- Unmatched DFPR (Manual Review) (87) ---
   WOODS ULMA                          | Exp: 04/30/2028
-  IBARRA XOCHITL                      | Exp: 04/30/2028
-  NEVITT AMY                          | Exp: 04/30/2028
-  SUTTON MORGAN MARSHON               | Exp: 04/30/2028
-  TOLBERT TAPEKA                      | Exp: 04/30/2028
-  GILJEN DANIEL                       | Exp: 04/30/2028
-  BROWN DALTON                        | Exp: 04/30/2028
-  NWAOKOCHA CRYSTAL                   | Exp: 04/30/2028
-  PATTERSON MICHELLE                  | Exp: 04/30/2028
-  PATTERSON MICHELLE                  | Exp: 04/30/2028
   PATTERSON MICHELLE                  | Exp: 04/30/2028
   MROZ DANUTA                         | Exp: 04/30/2028
-  BROADWAY MELISSA                    | Exp: 04/30/2028
-  GORDON NOEMI                        | Exp: 04/30/2028
   OSHODI OLAITAN KAY                  | Exp: 04/30/2028
-  DAVE NIRAJ                          | Exp: 04/30/2028
   LAPINSKAS UGNE                      | Exp: 04/30/2028
-  LAPINSKAS UGNE                      | Exp: 04/30/2028
-  MARTIN ANDRE                        | Exp: 04/30/2028
-  CHAIDEZ CHRISTIAN                   | Exp: 04/30/2028
-  OLASUNKANMI ELIJAH                  | Exp: 04/30/2028
-  COWAN SABRINA                       | Exp: 04/30/2028
-  CALHOUN OZZIE                       | Exp: 04/30/2028
-  KIFLEGIORGIS KALEAB                 | Exp: 04/30/2028
-  GRIFFIE CHRISTOPHER                 | Exp: 04/30/2028
-  SPILOTRO JASMIN                     | Exp: 04/30/2028
   THOMAS LONNIE                       | Exp: 04/30/2028
-  DANIEL MIREYA                       | Exp: 04/30/2028
-  AKSONOV OLEKSII                     | Exp: 04/30/2028
-  NEAL ADRIEN                         | Exp: 04/30/2028
-  MOHAMMED ABDULLAH ALI               | Exp: 04/30/2028
-  RICHARD JAMES                       | Exp: 04/30/2028
-  ROMANO MARIO                        | Exp: 04/30/2028
-  GRIGGS KIMBERLY                     | Exp: 04/30/2028
-  MONTOYA ANDRES                      | Exp: 04/30/2028
-  GELAZIUS ANTHONY                    | Exp: 04/30/2028
-  SYED UMRAAN                         | Exp: 04/30/2028
-  YAN BOWEI                           | Exp: 04/30/2028
-  BONCHAK JONATHAN                    | Exp: 04/30/2028
-  COBO MACIAS CARLOS                  | Exp: 04/30/2028
   WILLIAMS RICHARD                    | Exp: 04/30/2027
-  REHANA ASHOUR                       | Exp: 04/30/2027
-  JOHNSON DAVID A                     | Exp: 04/30/2028
-  CHAPPLE BRITTANY                    | Exp: 04/30/2028
-  BROWN EUGENIA                       | Exp: 04/30/2028
   STANOEV MIODRAG                     | Exp: 04/30/2028
-  SHLAIN VERA                         | Exp: 04/30/2028
-  CALACCI TAYLOR                      | Exp: 04/30/2028
   SALEM OMAR                          | Exp: 04/30/2028
-  PRYMA JIM                           | Exp: 04/30/2028
   MORAN MANUEL                        | Exp: 04/30/2028
-  BRADLEY DIARA                       | Exp: 04/30/2028
-  JAVIER ARVIN                        | Exp: 04/30/2028
   JOHNSON JODY                        | Exp: 04/30/2028
-  JOHNSON JODY                        | Exp: 04/30/2028
-  YOUNG MICHELLE                      | Exp: 04/30/2028
-  LI JUN                              | Exp: 04/30/2028
-  PEJCHINOSKA IVONA                   | Exp: 04/30/2028
-  MILLER VERNITA                      | Exp: 04/30/2028
-  SAMEER HASAN                        | Exp: 04/30/2028
-  TUCCI TALIA                         | Exp: 04/30/2028
-  FRAZIER CARL                        | Exp: 04/30/2028
-  JIN CAIQING                         | Exp: 04/30/2028
-  HEISE SARAH                         | Exp: 04/30/2028
-  JACKSON CHANALE                     | Exp: 04/30/2028
-  GONZALEZ JR ANTHONY                 | Exp: 04/30/2028
   SHERWANI MUHAMMAD                   | Exp: 04/30/2028
-  MARSHALL DAMITA                     | Exp: 04/30/2028
-  CATO NICOLE                         | Exp: 04/30/2028
-  PHILLIPS SEDONIA                    | Exp: 04/30/2027
   PERKOWSKI KAZIMIERZ                 | Exp: 04/30/2028
   MUSKAL CATHLEEN                     | Exp: 04/30/2028
   ZALESKI MARIA                       | Exp: 04/30/2028
-  AMBOIAN ALEXANDER                   | Exp: 04/30/2028
-  SUZUKI BRANDON                      | Exp: 04/30/2028
-  CULLINA DAVID                       | Exp: 04/30/2028
-  HORNBERGER TODD                     | Exp: 04/30/2028
-  SHAH STEVEN                         | Exp: 04/30/2028
-  CARTER SPARKLE                      | Exp: 04/30/2028
-  MONTEALEGRE GINA                    | Exp: 04/30/2028
-  VALENZUELA NICOLE                   | Exp: 04/30/2028
-  ANOBAH EDWARD                       | Exp: 04/30/2028
-  GREGG SHAMAR                        | Exp: 04/30/2028
-  SADIKU TEFIK                        | Exp: 04/30/2028
-  LATEEF SYED N                       | Exp: 04/30/2028
-  BAYDA ELENA                         | Exp: 04/30/2028
-  FEDOROV PAVLO                       | Exp: 04/30/2028
-  ORBE MELIDA                         | Exp: 04/30/2028
-  TOUSSAINT MARCUS                    | Exp: 04/30/2028
-  FAHMI JUNAID                        | Exp: 04/30/2028
-  HERNANDEZ RAMON                     | Exp: 04/30/2028
-  YANG LUYANG                         | Exp: 04/30/2028
-  ALFAKIH ABDULLAH                    | Exp: 04/30/2028
-  WILLIAMS CAPRICE                    | Exp: 04/30/2028
-  BOONE WILANE                        | Exp: 04/30/2028
-  SUPTAVEEYING SINCHAI                | Exp: 04/30/2028
-  YAHAV DANIEL                        | Exp: 04/30/2028
-  PIERSON DANIEL                      | Exp: 04/30/2028
-  COLLINS LUKE                        | Exp: 04/30/2028
-  KOORS TRISHA                        | Exp: 04/30/2028
-  GORODESS DAVID                      | Exp: 04/30/2028
-  SADLER VINCENT                      | Exp: 04/30/2028
-  MUHAMMAD CASSANDRA                  | Exp: 04/30/2028
-  VILLA RAUL                          | Exp: 04/30/2028
-  MUCCI MARY                          | Exp: 04/30/2028
-  LUGO YVONNE                         | Exp: 04/30/2028
-  NORTON STEPHEN                      | Exp: 04/30/2028
   NORTON STEPHEN                      | Exp: 04/30/2028
   MANCILLA VANESSA                    | Exp: 04/30/2028
-  JOHNSON JACINTA                     | Exp: 04/30/2028
-  WALSH JAMES                         | Exp: 04/30/2028
-  MAUGERI M. VIRGINIA                 | Exp: 04/30/2028
-  RUDZKI ZACHARY                      | Exp: 04/30/2028
-  HENLEY III JOHN                     | Exp: 04/30/2028
-  LAMANTIA LORI                       | Exp: 04/30/2028
-  ANNAPRAGADA HARINATHBABU            | Exp: 04/30/2028
-  WEST GERALD                         | Exp: 04/30/2028
   QIU JIYAO                           | Exp: 04/30/2028
   DELGADO RICARDO                     | Exp: 04/30/2028
-  DELGADO RICARDO                     | Exp: 04/30/2028
   CARDELLO-RODRIGUEZ KAREN            | Exp: 04/30/2028
-  AFRIFAH PATRICK                     | Exp: 04/30/2028
-  BERKOWITZ HOWARD                    | Exp: 04/30/2028
-  GONZALEZ MELVIN                     | Exp: 04/30/2028
   AUNG MAUNG SAN                      | Exp: 04/30/2028
-  AUNG MAUNG SAN                      | Exp: 04/30/2028
-  DELANO DAVID                        | Exp: 04/30/2028
-  WINTER AARON                        | Exp: 04/30/2028
-  GARG SOURABH                        | Exp: 04/30/2028
-  COVARRUBIAS CRYSTAL                 | Exp: 04/30/2028
-  KEY LULA                            | Exp: 04/30/2028
-  CHEW KEAN                           | Exp: 04/30/2028
-  IBRAHIM ADAM                        | Exp: 04/30/2028
   CONWAY AZADEH                       | Exp: 04/30/2028
-  MASON JAMES                         | Exp: 04/30/2028
-  HERSZBERG ELYAHU                    | Exp: 04/30/2028
-  REDENIUS RYAN                       | Exp: 04/30/2028
-  ROEIL RIMONDA                       | Exp: 04/30/2028
-  TORKELSON KARI                      | Exp: 04/30/2028
-  LU JOHN                             | Exp: 04/30/2028
-  ROYAL CHRISTOPHER                   | Exp: 04/30/2028
-  FATIMA MAHVEEN                      | Exp: 04/30/2028
-  PITTMAN LATASHA                     | Exp: 04/30/2028
-  URBIZTONDO NED                      | Exp: 04/30/2028
   LANDETA PANTOJA MELANIE A           | Exp: 04/30/2028
-  DABEZIC DIJANA                      | Exp: 04/30/2028
   WHITMORE JOANNE                     | Exp: 04/30/2027
-  ALANIS LINDA                        | Exp: 04/30/2028
-  DEMEO GINA                          | Exp: 04/30/2028
+  MACNEIL ROBERT                      | Exp: 04/30/2028
   QING XIN                            | Exp: 04/30/2028
-  MOHAMMED NUSRATH                    | Exp: 04/30/2028
-  MCMANIGAL TIMOTHY                   | Exp: 04/30/2028
-  THOMAS NIDHIN                       | Exp: 04/30/2028
   GAZAFER AJRIJE                      | Exp: 04/30/2028
-  GAZAFER AJRIJE                      | Exp: 04/30/2028
-  CHAPMAN KELLY                       | Exp: 04/30/2028
   BELL CHARLES                        | Exp: 04/30/2028
   ADAMS LINDSAY                       | Exp: 04/30/2028
   GAMAZON MASANGCAY NANETTE           | Exp: 04/30/2028
-  GAMAZON MASANGCAY NANETTE           | Exp: 04/30/2028
   HASSAN SYED                         | Exp: 04/30/2028
-  HASSAN SYED                         | Exp: 04/30/2028
-  WOLFSON SHARON                      | Exp: 04/30/2028
-  MOHAMMED ABDUL                      | Exp: 04/30/2028
-  RYABCHUN MAKSYM                     | Exp: 04/30/2028
-  KEATING NICCI                       | Exp: 04/30/2028
-  BONNEMA COLLINS                     | Exp: 04/30/2028
-  MCANDREW PHILIP                     | Exp: 04/30/2028
-  OLMOS ESTRADA CONSTANCE             | Exp: 04/30/2028
-  ILORI PETER                         | Exp: 04/30/2028
-  MASOUD FARUK                        | Exp: 04/30/2028
-  PATEL HIRAKKUMAR                    | Exp: 04/30/2028
-  TAWFIK MILENA                       | Exp: 04/30/2028
   SUELL AJIA                          | Exp: 04/30/2028
   WALKER-STARR APRIL                  | Exp: 04/30/2028
-  WALKER-STARR APRIL                  | Exp: 04/30/2028
-  BENTKOWSKI PAUL                     | Exp: 04/30/2028
-  PATEL MINAL                         | Exp: 04/30/2028
-  COX ANTONIO                         | Exp: 04/30/2028
-  SHUTLER ANNE                        | Exp: 04/30/2028
   BRUMELL DOMINIQUE                   | Exp: 04/30/2028
-  THOMAS KEEYA                        | Exp: 04/30/2028
-  POLLOCK CHRIS                       | Exp: 04/30/2028
-  PACHECO CONSUELO                    | Exp: 04/30/2028
-  HENNINGTON DARIUS                   | Exp: 04/30/2028
-  DZANOVIC FAHRUDIN                   | Exp: 04/30/2027
   XIN JIAKUN                          | Exp: 04/30/2027
   MURTISHI JETON                      | Exp: 04/30/2028
-  GUZMAN JOHN                         | Exp: 04/30/2028
-  BENAVIDEZ ANDREA                    | Exp: 04/30/2028
-  MARTINEZ LUIS                       | Exp: 04/30/2028
   ATSAVES PAT                         | Exp: 04/30/2028
   CHAVEZ ULIER L                      | Exp: 04/30/2028
-  TYNER JANITA                        | Exp: 04/30/2028
   CLYMER KRISTOPHER                   | Exp: 04/30/2028
   WELLS LAKITA                        | Exp: 04/30/2028
-  WELLS LAKITA                        | Exp: 04/30/2028
-  MACNEIL ROBERT                      | Exp: 04/30/2028
-  GONG JANNIE                         | Exp: 04/30/2028
-  JOHNSON JAMEY                       | Exp: 04/30/2028
   EVERETT SHEVAZ                      | Exp: 04/30/2028
-  LIBOT NATALIE                       | Exp: 04/30/2028
-  HARSCH KELLI                        | Exp: 04/30/2028
   DASILVA JONAH                       | Exp: 04/30/2028
-  CHEN QIANKUN                        | Exp: 04/30/2028
-  GRANT ERIC                          | Exp: 04/30/2028
-  BRADLEY SHEREE                      | Exp: 04/30/2028
-  PARIKH ADARSH                       | Exp: 04/30/2028
-  XUE YI                              | Exp: 04/30/2028
   MEYER LUZ                           | Exp: 04/30/2028
-  MEYER LUZ                           | Exp: 04/30/2028
-  BANKS SHENIKA                       | Exp: 04/30/2028
-  RENNER BRANDON                      | Exp: 04/30/2028
-  JEAN SCOTT                          | Exp: 04/30/2028
   KHAN SALMAN                         | Exp: 04/30/2028
   KING RAQUEL                         | Exp: 04/30/2028
-  KOVACEVIC LILLY                     | Exp: 04/30/2028
   PATTERSON NICK                      | Exp: 04/30/2027
   PATTERSON NICK                      | Exp: 04/30/2027
   PATTERSON NICK                      | Exp: 04/30/2027
-  PATTERSON NICK                      | Exp: 04/30/2027
-  PATTERSON NICK                      | Exp: 04/30/2027
-  MAXWELL MARY                        | Exp: 04/30/2027
-  HERNANDEZ FABIOLA                   | Exp: 07/31/2026
   HEIDENRY NICHOLAS                   | Exp: 04/30/2028
   RODRIGUEZ FRANCISCO                 | Exp: 04/30/2028
-  RODRIGUEZ FRANCISCO                 | Exp: 04/30/2028
-  ROJAS ERIC                          | Exp: 04/30/2028
-  WALZEL GREG                         | Exp: 04/30/2028
-  KILLION MARK                        | Exp: 04/30/2028
   AWAN CARMEN                         | Exp: 04/30/2028
   WEED HOGAN KAREN                    | Exp: 04/30/2028
-  MAYRA JEFFREY                       | Exp: 04/30/2028
-  STRAIGHT LENA                       | Exp: 04/30/2028
   STRAIGHT LENA                       | Exp: 04/30/2028
   STINSON DERRICK DAVID               | Exp: 04/30/2028
-  TRISTAN HORACIO                     | Exp: 04/30/2028
-  GOMEZ ALAN                          | Exp: 04/30/2028
   GAZAFER SYLEJMAN                    | Exp: 04/30/2028
   RIOSZERTUCHEBARRANTE JUAN           | Exp: 04/30/2028
   HSU JIAMIENE                        | Exp: 04/30/2028
-  DARLING AMY                         | Exp: 04/30/2028
-  HONDRAS TIFFANY                     | Exp: 04/30/2028
-  MARKOVIC ANA                        | Exp: 04/30/2028
-  ANGELOPOULOS TED                    | Exp: 04/30/2028
   SYED SHAH NAWAZ ALI                 | Exp: 04/30/2028
-  SYED SHAH NAWAZ ALI                 | Exp: 04/30/2028
-  RIJAL DEV                           | Exp: 04/30/2028
   SUAREZ ALISON                       | Exp: 04/30/2027
-  TAYLOR EVAN                         | Exp: 07/31/2028
-  SCIORE GINA                         | Exp: 04/30/2028
   VOS EAMON                           | Exp: 04/30/2028
-  KOWALSKI OLGA                       | Exp: 04/30/2028
   ROSADO MORGAN                       | Exp: 04/30/2028
-  HENLEY JOSEPH                       | Exp: 04/30/2028
-  GLOVER DARNELL                      | Exp: 04/30/2028
-  MILLER JONATHAN                     | Exp: 04/30/2028
-  PARMAR KETKI                        | Exp: 04/30/2028
-  PATEL IBRAHIM                       | Exp: 04/30/2028
-  OWENS ANDREA                        | Exp: 04/30/2028
-  DIXON SADE                          | Exp: 04/30/2028
-  CRAIGHEAD CATHERINE                 | Exp: 04/30/2028
-  STEGMUELLER MICHELLE                | Exp: 04/30/2028
   MEDAWAR TOMMY                       | Exp: 04/30/2028
-  YOUNG JAIDEN                        | Exp: 04/30/2028
-  MCKENZIE LA MARR                    | Exp: 04/30/2028
-  EDWARDS NONA                        | Exp: 04/30/2028
-  MACLAGAN MATTHEW                    | Exp: 04/30/2027
   BELLO ELIAS                         | Exp: 04/30/2027
-  BROUGHTON TIVIA                     | Exp: 07/31/2026
-  RICKETTS MICHAEL                    | Exp: 04/30/2028
-  JOZIC DRAZENKO                      | Exp: 04/30/2028
-  WEWERKA RYAN                        | Exp: 04/30/2028
   ALI MOHAMMAD HAMED                  | Exp: 04/30/2028
-  ENGLE BRANDON                       | Exp: 04/30/2028
-  CASTON ERNEST                       | Exp: 04/30/2028
-  DEANER JAMES                        | Exp: 04/30/2028
-  ABED AMIR                           | Exp: 04/30/2028
-  POPOSKI IVICA                       | Exp: 04/30/2028
   CRUMBLEY BARNETT DAWN               | Exp: 04/30/2028
-  OCAMPO JANET                        | Exp: 04/30/2028
   BOOTH LAKEISHA                      | Exp: 04/30/2028
-  TOVAR MIGUEL                        | Exp: 04/30/2028
   ENG MATTHEW CALEB                   | Exp: 04/30/2028
-  ENG MATTHEW CALEB                   | Exp: 04/30/2028
-  CASTRO SONIA                        | Exp: 04/30/2028
   MOHAMMED ABDUL MAJEED ADN           | Exp: 04/30/2028
-  SMITH ARYELLE                       | Exp: 04/30/2028
-  MARTINEZ CRYSTAL                    | Exp: 04/30/2028
-  HARRINGTON LATASHA                  | Exp: 04/30/2028
-  WEST MASON                          | Exp: 04/30/2028
   HARLOW LYLE                         | Exp: 04/30/2027
   HARLOW LYLE                         | Exp: 04/30/2027
-  HARLOW LYLE                         | Exp: 04/30/2027
-  HARLOW LYLE                         | Exp: 04/30/2027
-  HARLOW LYLE                         | Exp: 04/30/2027
-  JEON JANE                           | Exp: 04/30/2028
   GUNDOGDU MUCAHIT                    | Exp: 04/30/2028
-  ROLDAN AIDA                         | Exp: 04/30/2028
-  MORRISON BRIAN                      | Exp: 04/30/2028
-  TILCHE JOELLE                       | Exp: 04/30/2028
-  BRIGHT TAMARA                       | Exp: 04/30/2028
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
-  ORTEGA GRISELDA                     | Exp: 04/30/2028
-  NEELY HANNAH                        | Exp: 04/30/2028
-  NIKOLOV NIKOLA                      | Exp: 04/30/2028
-  BUTT FAIZA                          | Exp: 04/30/2028
-  DAWSON KAZZ                         | Exp: 04/30/2028
+  GIBSON SANDRA FELECIA               | Exp: 04/30/2028
   WOODEN-SEAWOOD CASSANDRA            | Exp: 04/30/2028
   DEPALMA ROBERT                      | Exp: 04/30/2028
-  DEPALMA ROBERT                      | Exp: 04/30/2028
-  WILLIS JOHN                         | Exp: 04/30/2028
-  CASALINA JANET                      | Exp: 04/30/2028
-  DEVINE MICHAEL                      | Exp: 04/30/2028
-  HOLT-TUCKER JENNIFER C              | Exp: 04/30/2028
-  BARNETT KEVIN                       | Exp: 04/30/2028
-  SHIMBERG DAVID                      | Exp: 04/30/2028
-  LAM AMADOU                          | Exp: 04/30/2028
   LAM AMADOU                          | Exp: 04/30/2028
   SAVINO CATERINA                     | Exp: 04/30/2028
-  COLEMAN KEVIN                       | Exp: 04/30/2028
   MARTINEZ ALBERTO                    | Exp: 04/30/2028
-  TAYLOR SHAUNESE                     | Exp: 04/30/2028
   BARRAZA LUCIA                       | Exp: 04/30/2028
   LOPEZ FRANCISCO                     | Exp: 04/30/2028
-  LOPEZ FRANCISCO                     | Exp: 04/30/2028
-  DAVIS MATTHEW                       | Exp: 04/30/2028
-  LARUE JAMES                         | Exp: 04/30/2028
-  ORTIZ AMEERA                        | Exp: 04/30/2028
   ZHUANG TIANLEI                      | Exp: 04/30/2028
-  MOHAMMAD MOHAMMAD                   | Exp: 04/30/2028
-  GUNDOGDU CENNET                     | Exp: 04/30/2028
-  KING JASON                          | Exp: 04/30/2028
-  LOWERY TAI                          | Exp: 04/30/2028
-  SENKOW PIOTR                        | Exp: 04/30/2028
-  SULEJMANI RODRIGO                   | Exp: 04/30/2028
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
-  XING LI                             | Exp: 04/30/2028
-  SULEJMANI ROALDO                    | Exp: 04/30/2028
-  HITE DESTINY                        | Exp: 04/30/2028
-  ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
   ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
-  GIBSON SANDRA FELECIA               | Exp: 04/30/2028
   BOVYN DAVID                         | Exp: 04/30/2028
-  GARRY NICOLL                        | Exp: 04/30/2028
   GUNO DOMINADOR                      | Exp: 04/30/2028
-  CHOTOOSINGH MICHELLE                | Exp: 04/30/2028
-  WHITESIDE JOE                       | Exp: 04/30/2028
-  REHMAN SALMAN                       | Exp: 04/30/2028
-  REHMAN SALMAN                       | Exp: 04/30/2028
   HENDERSON-DIXON JASMINE             | Exp: 04/30/2028
-  DELANEY JENNIFER                    | Exp: 04/30/2028
-  MOSS ASHLEY                         | Exp: 04/30/2028
-  BRYANT ARMARION                     | Exp: 04/30/2028
