@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-11-30
+[KHA] License Renewal Report — 2026-12-02
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     798
+REMOVE (already renewed):     797
 KEEP (needs renewal):         147
-KEEP (no match in DFPR):      1081
-Total needing renewal:        1228
+KEEP (no match in DFPR):      1084
+Total needing renewal:        1231
 
---- Agents Who Renewed (798) ---
+--- Agents Who Renewed (797) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -115,7 +115,6 @@ Total needing renewal:        1228
   Brian Vega                          | expires 04/30/2028 (already renewed)
   Brian Wacht                         | expires 04/30/2028 (already renewed)
   Brian Wilson                        | expires 04/30/2027 (already renewed)
-  Brittany Chapple                    | expires 04/30/2028 (already renewed)
   Brittany Holyfield                  | expires 04/30/2028 (already renewed)
   Bryan Keubeng                       | expires 04/30/2028 (already renewed)
   Bryce Minetz                        | expires 04/30/2028 (already renewed)
@@ -974,6 +973,7 @@ Total needing renewal:        1228
   ZALESKI MARIA                       | Exp: 04/30/2028
   NORTON STEPHEN                      | Exp: 04/30/2028
   MANCILLA VANESSA                    | Exp: 04/30/2028
+  BELL CHARLES                        | Exp: 04/30/2028
   QIU JIYAO                           | Exp: 04/30/2028
   DELGADO RICARDO                     | Exp: 04/30/2028
   CARDELLO-RODRIGUEZ KAREN            | Exp: 04/30/2028
@@ -984,7 +984,6 @@ Total needing renewal:        1228
   MACNEIL ROBERT                      | Exp: 04/30/2028
   QING XIN                            | Exp: 04/30/2028
   GAZAFER AJRIJE                      | Exp: 04/30/2028
-  BELL CHARLES                        | Exp: 04/30/2028
   ADAMS LINDSAY                       | Exp: 04/30/2028
   GAMAZON MASANGCAY NANETTE           | Exp: 04/30/2028
   HASSAN SYED                         | Exp: 04/30/2028
