@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-04
+[KHA] License Renewal Report — 2026-12-05
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     871
+REMOVE (already renewed):     870
 KEEP (needs renewal):         157
 KEEP (no match in DFPR):      999
 Total needing renewal:        1156
 
---- Agents Who Renewed (871) ---
+--- Agents Who Renewed (870) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -122,6 +122,7 @@ Total needing renewal:        1156
   Brian Vega                          | expires 04/30/2028 (already renewed)
   Brian Wacht                         | expires 04/30/2028 (already renewed)
   Brian Wilson                        | expires 04/30/2027 (already renewed)
+  Brittany Chapple                    | expires 04/30/2028 (already renewed)
   Brittany Holyfield                  | expires 04/30/2028 (already renewed)
   Bryan Keubeng                       | expires 04/30/2028 (already renewed)
   Bryce Minetz                        | expires 04/30/2028 (already renewed)
@@ -135,6 +136,7 @@ Total needing renewal:        1156
   Caroline Mesaf                      | expires 04/30/2028 (already renewed)
   Caroline Seufert                    | expires 04/30/2028 (already renewed)
   Casey Merchant                      | expires 04/30/2028 (already renewed)
+  Cassandra Muhammad                  | expires 04/30/2028 (already renewed)
   Catherine Craighead                 | expires 04/30/2028 (already renewed)
   Catty Salgado                       | expires 04/30/2028 (already renewed)
   Cennet Gundogdu                     | expires 04/30/2028 (already renewed)
@@ -177,7 +179,6 @@ Total needing renewal:        1156
   Dalton Brown                        | expires 04/30/2028 (already renewed)
   Damaris Aquino                      | expires 04/30/2028 (already renewed)
   Daniel Fudali                       | expires 04/30/2028 (already renewed)
-  Daniel Gilten                       | expires 04/30/2028 (already renewed)
   Daniel Hengelmann                   | expires 04/30/2028 (already renewed)
   Daniel Krolopp                      | expires 04/30/2028 (already renewed)
   Daniel Pierson                      | expires 04/30/2028 (already renewed)
@@ -258,7 +259,6 @@ Total needing renewal:        1156
   Errol Jones                         | expires 04/30/2028 (already renewed)
   Ethan Forman                        | expires 04/30/2028 (already renewed)
   Eugene Beckles                      | expires 04/30/2028 (already renewed)
-  Eugenia Brown                       | expires 04/30/2028 (already renewed)
   Eunice Garcia                       | expires 04/30/2028 (already renewed)
   Evan Taylor                         | expires 07/31/2028 (already renewed)
   Fabiola Hernandez                   | expires 07/31/2026 (already renewed)
@@ -334,6 +334,7 @@ Total needing renewal:        1156
   Jada Keyes                          | expires 04/30/2028 (already renewed)
   Jaiden Young                        | expires 04/30/2028 (already renewed)
   Jalen Hopson                        | expires 04/30/2028 (already renewed)
+  James Basile                        | expires 04/30/2028 (already renewed)
   James Deaner                        | expires 04/30/2028 (already renewed)
   James Garrison                      | expires 04/30/2028 (already renewed)
   James Gentile                       | expires 04/30/2028 (already renewed)
@@ -389,12 +390,10 @@ Total needing renewal:        1156
   John Lu                             | expires 04/30/2028 (already renewed)
   John Michaels                       | expires 04/30/2028 (already renewed)
   John Oshana                         | expires 04/30/2028 (already renewed)
-  John Simmons                        | expires 04/30/2028 (already renewed)
   John Vlahavas                       | expires 04/30/2028 (already renewed)
   John Weidner                        | expires 04/30/2028 (already renewed)
   John Willis                         | expires 04/30/2028 (already renewed)
   Johnetta Reeves                     | expires 04/30/2028 (already renewed)
-  Johny Massih                        | expires 04/30/2027 (already renewed)
   Jonathan Bonchak                    | expires 04/30/2028 (already renewed)
   Jonathan Miller                     | expires 04/30/2028 (already renewed)
   Jonathan Rusnak                     | expires 04/30/2028 (already renewed)
@@ -1107,10 +1106,14 @@ Total needing renewal:        1156
   SOMERVILLE LATONYA                  | Exp: 04/30/2028
   SOMERVILLE LATONYA                  | Exp: 04/30/2028
   SHERWANI MUHAMMAD                   | Exp: 04/30/2028
+  WEISS RISA                          | Exp: 04/30/2027
+  WEISS RISA                          | Exp: 04/30/2027
   PERKOWSKI KAZIMIERZ                 | Exp: 04/30/2028
   MESAF CAROLINE                      | Exp: 04/30/2028
   MESAF CAROLINE                      | Exp: 04/30/2028
   MUSKAL CATHLEEN                     | Exp: 04/30/2028
+  PRADO JIMMY                         | Exp: 04/30/2028
+  PRADO JIMMY                         | Exp: 04/30/2028
   ZALESKI MARIA                       | Exp: 04/30/2028
   WARNER THOMAS                       | Exp: 04/30/2028
   WARNER THOMAS                       | Exp: 04/30/2028
@@ -1164,8 +1167,6 @@ Total needing renewal:        1156
   ANDERSON KATHERINE                  | Exp: 04/30/2027
   NORENA AUGUSTO                      | Exp: 04/30/2027
   NORENA AUGUSTO                      | Exp: 04/30/2027
-  WEISS RISA                          | Exp: 04/30/2027
-  WEISS RISA                          | Exp: 04/30/2027
   KACHOS STEPHANIE                    | Exp: 04/30/2027
   KACHOS STEPHANIE                    | Exp: 04/30/2027
   ANDRADE ANDY                        | Exp: 04/30/2027
@@ -1176,8 +1177,6 @@ Total needing renewal:        1156
   ENGELHARDT TREVOR                   | Exp: 04/30/2028
   CLESS MARTIN                        | Exp: 04/30/2028
   CLESS MARTIN                        | Exp: 04/30/2028
-  PRADO JIMMY                         | Exp: 04/30/2028
-  PRADO JIMMY                         | Exp: 04/30/2028
   LUGO YVONNE                         | Exp: 04/30/2028
   LUGO YVONNE                         | Exp: 04/30/2028
   NORTON STEPHEN                      | Exp: 04/30/2028
@@ -1203,6 +1202,7 @@ Total needing renewal:        1156
   BEHRENS J MARIA                     | Exp: 04/30/2028
   MA KRISTY                           | Exp: 04/30/2028
   MA KRISTY                           | Exp: 04/30/2028
+  TAWFIK MILENA                       | Exp: 04/30/2028
   QIU JIYAO                           | Exp: 04/30/2028
   DELGADO RICARDO                     | Exp: 04/30/2028
   CARDELLO-RODRIGUEZ KAREN            | Exp: 04/30/2028
@@ -1234,6 +1234,8 @@ Total needing renewal:        1156
   BLAUVISSE LIHI                      | Exp: 04/30/2028
   LOZA ROBERTO                        | Exp: 04/30/2028
   LOZA ROBERTO                        | Exp: 04/30/2028
+  WOODS KIM                           | Exp: 04/30/2028
+  WOODS KIM                           | Exp: 04/30/2028
   PINAL SUZY                          | Exp: 04/30/2028
   PINAL SUZY                          | Exp: 04/30/2028
   WONZER ADRIENNE                     | Exp: 04/30/2028
@@ -1271,7 +1273,6 @@ Total needing renewal:        1156
   BALTAZAR LISETTE                    | Exp: 04/30/2028
   HASSAN SYED                         | Exp: 04/30/2028
   OLMOS ESTRADA CONSTANCE             | Exp: 04/30/2028
-  TAWFIK MILENA                       | Exp: 04/30/2028
   SUELL AJIA                          | Exp: 04/30/2028
   WALKER-STARR APRIL                  | Exp: 04/30/2028
   BRUMELL DOMINIQUE                   | Exp: 04/30/2028
@@ -1295,12 +1296,12 @@ Total needing renewal:        1156
   SMAGLINSKI ELIANA                   | Exp: 04/30/2028
   RIOS MELISSA                        | Exp: 04/30/2028
   RIOS MELISSA                        | Exp: 04/30/2028
-  WOODS KIM                           | Exp: 04/30/2028
-  WOODS KIM                           | Exp: 04/30/2028
   ATSAVES PAT                         | Exp: 04/30/2028
   CHAVEZ ULIER L                      | Exp: 04/30/2028
   HOWARD COREY                        | Exp: 04/30/2028
   HOWARD COREY                        | Exp: 04/30/2028
+  POWELL GREGORY                      | Exp: 04/30/2028
+  POWELL GREGORY                      | Exp: 04/30/2028
   PEARLMAN MATT                       | Exp: 04/30/2028
   PEARLMAN MATT                       | Exp: 04/30/2028
   HIRSCH TIFFANY                      | Exp: 04/30/2028
@@ -1318,6 +1319,7 @@ Total needing renewal:        1156
   ARRIETA AMBROSE                     | Exp: 04/30/2028
   ARRIETA AMBROSE                     | Exp: 04/30/2028
   EVERETT SHEVAZ                      | Exp: 04/30/2028
+  HSU JIAMIENE                        | Exp: 04/30/2028
   LIBOT NATALIE                       | Exp: 04/30/2028
   LIBOT NATALIE                       | Exp: 04/30/2028
   DASILVA JONAH                       | Exp: 04/30/2028
@@ -1367,8 +1369,6 @@ Total needing renewal:        1156
   GARIBAY ANDRES                      | Exp: 04/30/2028
   CURLEY ROBERT                       | Exp: 04/30/2028
   CURLEY ROBERT                       | Exp: 04/30/2028
-  POWELL GREGORY                      | Exp: 04/30/2028
-  POWELL GREGORY                      | Exp: 04/30/2028
   AWAN CARMEN                         | Exp: 04/30/2028
   AWAN CARMEN                         | Exp: 04/30/2028
   AWAN CARMEN                         | Exp: 04/30/2028
@@ -1395,6 +1395,8 @@ Total needing renewal:        1156
   KOMPERDA HALINA                     | Exp: 04/30/2028
   TANG MARCO                          | Exp: 04/30/2028
   TANG MARCO                          | Exp: 04/30/2028
+  SZEWCZYK DANIEL                     | Exp: 04/30/2028
+  SZEWCZYK DANIEL                     | Exp: 04/30/2028
   GAZAFER SYLEJMAN                    | Exp: 04/30/2028
   GAZAFER SYLEJMAN                    | Exp: 04/30/2028
   GAZAFER SYLEJMAN                    | Exp: 04/30/2028
@@ -1403,7 +1405,6 @@ Total needing renewal:        1156
   RIOSZERTUCHEBARRANTE JUAN           | Exp: 04/30/2028
   RIOSZERTUCHEBARRANTE JUAN           | Exp: 04/30/2028
   RIOSZERTUCHEBARRANTE JUAN           | Exp: 04/30/2028
-  HSU JIAMIENE                        | Exp: 04/30/2028
   DA SILVA JORDAN                     | Exp: 04/30/2028
   DA SILVA JORDAN                     | Exp: 04/30/2028
   MAKDA ADEEL                         | Exp: 04/30/2028
@@ -1424,8 +1425,6 @@ Total needing renewal:        1156
   QAISER NOUMAN                       | Exp: 04/30/2028
   LAREZ TEDDY                         | Exp: 04/30/2028
   LAREZ TEDDY                         | Exp: 04/30/2028
-  SZEWCZYK DANIEL                     | Exp: 04/30/2028
-  SZEWCZYK DANIEL                     | Exp: 04/30/2028
   AGNIHOTRI SANHITA                   | Exp: 04/30/2028
   AGNIHOTRI SANHITA                   | Exp: 04/30/2028
   EZEOKAFOR IKE                       | Exp: 04/30/2028
@@ -1446,6 +1445,8 @@ Total needing renewal:        1156
   PRINCE STACI                        | Exp: 04/30/2027
   PRINCE STACI                        | Exp: 04/30/2027
   BELLO ELIAS                         | Exp: 04/30/2027
+  RYAN JOSEPH                         | Exp: 04/30/2027
+  RYAN JOSEPH                         | Exp: 04/30/2027
   MENDEZ ALBERTO                      | Exp: 04/30/2028
   MENDEZ ALBERTO                      | Exp: 04/30/2028
   RICKETTS MICHAEL                    | Exp: 04/30/2028
@@ -1473,8 +1474,6 @@ Total needing renewal:        1156
   NATHAN ANDREW                       | Exp: 04/30/2027
   VISVADRA MICHAEL                    | Exp: 04/30/2027
   VISVADRA MICHAEL                    | Exp: 04/30/2027
-  RYAN JOSEPH                         | Exp: 04/30/2027
-  RYAN JOSEPH                         | Exp: 04/30/2027
   HAMILTON KIM                        | Exp: 04/30/2028
   HAMILTON KIM                        | Exp: 04/30/2028
   AVILA SANDRA                        | Exp: 04/30/2028
@@ -1513,8 +1512,10 @@ Total needing renewal:        1156
   LITTLETON TIMOTHY                   | Exp: 04/30/2028
   LITTLETON TIMOTHY                   | Exp: 04/30/2028
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
+  BARRAZA LUCIA                       | Exp: 04/30/2028
   ORTEGA GRISELDA                     | Exp: 04/30/2028
   ORTEGA GRISELDA                     | Exp: 04/30/2028
+  ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
   XU SHENGYU                          | Exp: 04/30/2027
   XU SHENGYU                          | Exp: 04/30/2027
   MARR TROY                           | Exp: 07/31/2026
@@ -1553,7 +1554,6 @@ Total needing renewal:        1156
   SAVINO CATERINA                     | Exp: 04/30/2028
   MARTINEZ ALBERTO                    | Exp: 04/30/2028
   TAYLOR SHAUNESE                     | Exp: 04/30/2028
-  BARRAZA LUCIA                       | Exp: 04/30/2028
   LOPEZ FRANCISCO                     | Exp: 04/30/2028
   ZHUANG TIANLEI                      | Exp: 04/30/2028
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
@@ -1561,7 +1561,6 @@ Total needing renewal:        1156
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
   OCHOA IGNACIO                       | Exp: 04/30/2028
   OCHOA IGNACIO                       | Exp: 04/30/2028
-  ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
