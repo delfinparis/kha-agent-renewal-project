@@ -1,11 +1,12 @@
 First Name,Last Name,License Number,monday_item_id,monday_group
+Alyssa,Cruz,,13744838586,Kale Agents
 Francisco,Morales,,13733535974,Kale Agents
-Alice,Wang,,13733067176,Kale Agents
-Alberto,Fernandez,,13689938837,Kale Agents
+Alice,Wang,475211101,13733067176,Kale Agents
+Alberto,Fernandez,475198180,13689938837,Kale Agents
 Bojana,Vasiljevic,,13689099377,Kale Agents
 Derec,Wright,475200758,13548743946,Kale Agents
 Blanca,Trevino,475212341,13516366675,Kale Agents
-Elin,Muha,,13509578003,Kale Agents
+Elin,Muha,475221223,13509578003,Kale Agents
 Oleksii,Aksonov,475213341,13494151581,Kale Agents
 Kaleab,Kiflegiorgis,475208028,13491541841,Kale Agents
 Crystal,Nwaokocha,475189114,13447406962,Kale Agents
@@ -181,7 +182,6 @@ Jerel,Morris,475149657,359617248,Kale Agents
 Tiffany,Hirsch,475148076,359616683,Kale Agents
 Andrew,Da Silva,475170021,359616893,Kale Agents
 Kris,Clymer,475152976,359616714,Kale Agents
-Lakita,Wells-Smith,475154876,359620464,Kale Agents
 Lawrence,Mangalindan,475167303,359617365,Kale Agents
 Danny,Xin,471020261,359620465,Kale Agents
 Natalie,Libot,475168740,359617299,Kale Agents
@@ -233,7 +233,6 @@ TEST,Rea Endaya,,12881750076,Agent Intake / Review
 Sharlene,Kirsch,,12950925587,Agent Intake / Review
 Kim,Piccirilli,,13131510608,Agent Intake / Review
 Nick,Chiaramonte,,13155121026,Agent Intake / Review
-Elin,Muha,,13511309040,Agent Intake / Review
 Blanca,Trevino,,13527902538,Agent Intake / Review
 Alberto,Fernandez,,13691780737,Agent Intake / Review
 Bojana,Vasiljevic,,13698010269,Agent Intake / Review
