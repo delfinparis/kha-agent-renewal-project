@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-09
+[KHA] License Renewal Report — 2026-12-11
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     870
+REMOVE (already renewed):     866
 KEEP (needs renewal):         157
 KEEP (no match in DFPR):      1004
 Total needing renewal:        1161
 
---- Agents Who Renewed (870) ---
+--- Agents Who Renewed (866) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -564,7 +564,6 @@ Total needing renewal:        1161
   Maya Garland                        | expires 04/30/2028 (already renewed)
   Megan Osberger                      | expires 04/30/2028 (already renewed)
   Melanie Vaughn                      | expires 04/30/2028 (already renewed)
-  Melesa Freerks                      | expires 04/30/2028 (already renewed)
   Melida Orbe                         | expires 04/30/2028 (already renewed)
   Melissa Barre                       | expires 04/30/2028 (already renewed)
   Melissa Broadway                    | expires 04/30/2028 (already renewed)
@@ -718,7 +717,6 @@ Total needing renewal:        1161
   Ryan Redenius                       | expires 04/30/2028 (already renewed)
   Ryan Wewerka                        | expires 04/30/2028 (already renewed)
   Sa Zhao                             | expires 04/30/2028 (already renewed)
-  Sabrina Cowan                       | expires 04/30/2028 (already renewed)
   Sabrina Mcneal                      | expires 04/30/2028 (already renewed)
   Sade Dixon                          | expires 04/30/2028 (already renewed)
   Sally Baker                         | expires 04/30/2028 (already renewed)
@@ -730,7 +728,6 @@ Total needing renewal:        1161
   Samuel Razo                         | expires 04/30/2028 (already renewed)
   Samuel Sykes                        | expires 04/30/2028 (already renewed)
   Sandra Avila                        | expires 04/30/2028 (already renewed)
-  Sandrine Scott                      | expires 04/30/2028 (already renewed)
   Sanhita Agnihotri                   | expires 04/30/2028 (already renewed)
   Sanjay Kumar                        | expires 04/30/2028 (already renewed)
   Sanjay Patel                        | expires 04/30/2028 (already renewed)
@@ -822,7 +819,6 @@ Total needing renewal:        1161
   Timothy Littleton                   | expires 04/30/2028 (already renewed)
   Timothy Ritchey                     | expires 04/30/2028 (already renewed)
   Tivia Broughton                     | expires 07/31/2026 (already renewed)
-  Todd Hornberger                     | expires 04/30/2028 (already renewed)
   Tony Razik                          | expires 04/30/2028 (already renewed)
   Tosh Chandy                         | expires 04/30/2028 (already renewed)
   Trevor Engelhardt                   | expires 04/30/2028 (already renewed)
@@ -1111,16 +1107,17 @@ Total needing renewal:        1161
   ENG MATTHEW CALEB                   | Exp: 04/30/2028
   MOHAMMED ABDUL MAJEED ADN           | Exp: 04/30/2028
   WOODEN-SEAWOOD CASSANDRA            | Exp: 04/30/2028
+  DEPALMA ROBERT                      | Exp: 04/30/2028
   GUNDOGDU MUCAHIT                    | Exp: 04/30/2028
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
   BARRAZA LUCIA                       | Exp: 04/30/2028
   ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
   GIBSON SANDRA FELECIA               | Exp: 04/30/2028
-  DEPALMA ROBERT                      | Exp: 04/30/2028
   BOVYN DAVID                         | Exp: 04/30/2028
   WELLS LAKITA                        | Exp: 04/30/2028
   LAM AMADOU                          | Exp: 04/30/2028
   SAVINO CATERINA                     | Exp: 04/30/2028
+  REHMAN SALMAN                       | Exp: 04/30/2028
   MARTINEZ ALBERTO                    | Exp: 04/30/2028
   GILJEN DANIEL                       | Exp: 04/30/2028
   TAYLOR SHAUNESE                     | Exp: 04/30/2028
@@ -1130,6 +1127,5 @@ Total needing renewal:        1161
   COBO MACIAS CARLOS                  | Exp: 04/30/2028
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
   GUNO DOMINADOR                      | Exp: 04/30/2028
-  REHMAN SALMAN                       | Exp: 04/30/2028
   HENDERSON-DIXON JASMINE             | Exp: 04/30/2028
   DELANEY JENNIFER                    | Exp: 04/30/2028
