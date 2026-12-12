@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-11
+[KHA] License Renewal Report — 2026-12-12
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     866
-KEEP (needs renewal):         157
+REMOVE (already renewed):     867
+KEEP (needs renewal):         156
 KEEP (no match in DFPR):      1004
-Total needing renewal:        1161
+Total needing renewal:        1160
 
---- Agents Who Renewed (866) ---
+--- Agents Who Renewed (867) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -375,6 +375,7 @@ Total needing renewal:        1161
   Jennifer Rodriguez                  | expires 04/30/2028 (already renewed)
   Jennifer Wei                        | expires 04/30/2028 (already renewed)
   Jennifer Willis- Doyle              | expires 04/30/2028 (already renewed)
+  Jenny Madere                        | expires 04/30/2028 (already renewed)
   Jenny Paylian                       | expires 04/30/2028 (already renewed)
   Jerel Morris                        | expires 04/30/2028 (already renewed)
   Jerri Bush                          | expires 04/30/2028 (already renewed)
@@ -875,7 +876,7 @@ Total needing renewal:        1161
   Zenecia Anderson                    | expires 04/30/2028 (already renewed)
   Zumreta Hadzic                      | expires 04/30/2028 (already renewed)
 
---- Agents Still Needing Renewal (157) ---
+--- Agents Still Needing Renewal (156) ---
   Abdelrahman Kadadha                 | expires 04/30/2026 (needs renewal)
   Aileen Youkhanis                    | expires 04/30/2026 (needs renewal)
   Alisha Harris                       | expires 04/30/2026 (needs renewal)
@@ -938,7 +939,6 @@ Total needing renewal:        1161
   Jamye Paul                          | expires 04/30/2026 (needs renewal)
   Jazmine Butler                      | expires 04/30/2026 (needs renewal)
   Jennifer Bahena                     | expires 04/30/2024 (needs renewal)
-  Jenny Madere                        | expires 04/30/2026 (needs renewal)
   Jerel Powell                        | expires 04/30/2026 (needs renewal)
   Jesse Frageman                      | expires 04/30/2026 (needs renewal)
   Jesse Myles                         | expires 04/30/2026 (needs renewal)
