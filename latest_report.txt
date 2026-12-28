@@ -1,4 +1,4 @@
-[KHA] License Renewal Report — 2026-12-27
+[KHA] License Renewal Report — 2026-12-28
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
@@ -68,7 +68,6 @@ Total needing renewal:        1163
   Andrea Pesce                        | expires 04/30/2028 (already renewed)
   Andres Garibay                      | expires 04/30/2028 (already renewed)
   Andres Montoya                      | expires 04/30/2028 (already renewed)
-  Andres Mota Ruiz                    | expires 04/30/2028 (already renewed)
   Andrew Nathan                       | expires 04/30/2027 (already renewed)
   Andrew Taylor                       | expires 04/30/2028 (already renewed)
   Andrew Yurasek                      | expires 04/30/2028 (already renewed)
@@ -724,6 +723,7 @@ Total needing renewal:        1163
   Rosalind Morris                     | expires 04/30/2028 (already renewed)
   Ruben Camacho                       | expires 04/30/2028 (already renewed)
   Ruth Wallace                        | expires 04/30/2028 (already renewed)
+  Ryan Beard                          | expires 04/30/2028 (already renewed)
   Ryan Liang                          | expires 04/30/2028 (already renewed)
   Ryan Raymundo                       | expires 04/30/2028 (already renewed)
   Ryan Redenius                       | expires 04/30/2028 (already renewed)
