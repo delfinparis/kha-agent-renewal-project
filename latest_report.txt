@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-29
+[KHA] License Renewal Report — 2026-12-30
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     880
+REMOVE (already renewed):     879
 KEEP (needs renewal):         156
 KEEP (no match in DFPR):      1009
 Total needing renewal:        1165
 
---- Agents Who Renewed (880) ---
+--- Agents Who Renewed (879) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -709,7 +709,6 @@ Total needing renewal:        1165
   Renee Matthews-Cravens              | expires 04/30/2028 (already renewed)
   Revae Schneider                     | expires 04/30/2028 (already renewed)
   Rhyan Curtis                        | expires 04/30/2028 (already renewed)
-  Ricardo Jimenez                     | expires 04/30/2028 (already renewed)
   Richard Hosmer                      | expires 04/30/2028 (already renewed)
   Richard Vazquez                     | expires 04/30/2028 (already renewed)
   Rimonda Roeil                       | expires 04/30/2028 (already renewed)
