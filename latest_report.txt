@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-30
+[KHA] License Renewal Report — 2026-12-31
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     879
+REMOVE (already renewed):     881
 KEEP (needs renewal):         156
 KEEP (no match in DFPR):      1009
 Total needing renewal:        1165
 
---- Agents Who Renewed (879) ---
+--- Agents Who Renewed (881) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -300,6 +300,7 @@ Total needing renewal:        1165
   George Tai                          | expires 04/30/2028 (already renewed)
   Gerald West                         | expires 04/30/2028 (already renewed)
   Gina DeMeo                          | expires 04/30/2028 (already renewed)
+  Gina Montealegre                    | expires 04/30/2028 (already renewed)
   Gina Sciore                         | expires 04/30/2028 (already renewed)
   Gloria Espinosa                     | expires 04/30/2028 (already renewed)
   Graham Bell                         | expires 04/30/2028 (already renewed)
@@ -773,6 +774,7 @@ Total needing renewal:        1165
   Shlomo Arel                         | expires 04/30/2027 (already renewed)
   Shreejana Paudel                    | expires 04/30/2028 (already renewed)
   Siamak Jahangiri                    | expires 04/30/2028 (already renewed)
+  Sierra Kyles                        | expires 04/30/2028 (already renewed)
   Simplisio Perez                     | expires 04/30/2028 (already renewed)
   Sinchai Suptaveeying                | expires 04/30/2028 (already renewed)
   Snezhana Ristova                    | expires 04/30/2028 (already renewed)
